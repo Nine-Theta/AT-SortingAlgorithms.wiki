@@ -1,0 +1,19 @@
+
+![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/23b0ca3d-8803-4242-88a5-7f0607dca189)
+![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/d0a914f5-311f-4918-af15-d3509714f892)
+
+Inverted – Array filled with descending sequential numbers in range n .. 1.
+
+Pyramid – Array filled with ascending every sequential even number starting at 0, until reaching n-1, then descending by every sequential odd number until 1.
+
+Random Order – Array filled with every number in range 1 .. n, then randomized through Fisher-Yates shuffle. Random is seeded with 0.
+
+Stair x – Array filled by ascending numbers in steps of x size, until reaching the closest number to n, then starting over from 0 again. Using algorithm of  ([i] = (i % (ArrayLength / x +1)) * x).
+
+Half-n-Half – Array filled interchangeably by 0 & n.
+
+All Elements 0 – Every element is 0.
+
+Random Values – Array filled by random values in Range 0 – 100.
+
+Sorted – Array is already sorted.
