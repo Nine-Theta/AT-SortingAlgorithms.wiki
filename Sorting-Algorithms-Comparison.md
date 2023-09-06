@@ -3,6 +3,9 @@
 
 ## Testing setup
 
+Tests were performed using my own implementation of the algorithms in Unity. 
+
+
 ### Algorithms tested
 * [Bubble Sort](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation#bubble-sort)
 * [Optimized Bubble Sort](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation#optimized-bubble-sort)
@@ -39,6 +42,8 @@ with the algorithms being tested against each other on every variant per array s
 The algorithms are compared on two statistics,
 1. The amount of comparisons it makes between values
 2. The amount of times it writes data to the array
+
+I specifically did not compare completion time as this data would be influenced too much by the machine being tested on, the accuracy of the algorithm implementation, and on Unity's own performance.
 
 ![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/23b0ca3d-8803-4242-88a5-7f0607dca189)
 ![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/d0a914f5-311f-4918-af15-d3509714f892)
