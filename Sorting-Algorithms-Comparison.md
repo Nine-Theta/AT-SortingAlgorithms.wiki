@@ -4,11 +4,11 @@
 ## Testing setup
 
 ### Algorithms tested:
-* Bubble Sort
-* Optimized Bubble Sort
-* Insertion Sort
-* Selection Sort
-* Quick Sort
+* [Bubble Sort](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation#bubble-sort)
+* [Optimized Bubble Sort](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation#optimized-bubble-sort)
+* [Insertion Sort](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation#insertion-sort)
+* [Selection Sort](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation#selection-sort)
+* [Quick Sort](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation#quick-sort)
 
 ### Data Tested on:
 
