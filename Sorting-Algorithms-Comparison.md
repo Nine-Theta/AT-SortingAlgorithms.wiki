@@ -1,37 +1,38 @@
-Description
+## Description
 
-Testing setup
+## Testing setup
 
-Algorithms tested:
--Bubble Sort
--Optimized Bubble Sort
--Insertion Sort
--Selection Sort
--Quick Sort
+### Algorithms tested:
+* Bubble Sort
+* Optimized Bubble Sort
+* Insertion Sort
+* Selection Sort
+* Quick Sort
 
-Data Tested on:
+### Data Tested on:
 
 Three categories, each with a different array size. (twenty, a hundred, and a thousand elements)
 Each category has nine ways an array can be organized, with algorithms being tested against each other for each variant in each category.
 
-Array Variants:
+### Array Variants:
 
-Inverted – Array filled with descending sequential numbers in range n .. 1.
+* **Inverted** – Array filled with descending sequential numbers in range n .. 1.
 
-Pyramid – Array filled with ascending every sequential even number starting at 0, until reaching n-1, then descending by every sequential odd number until 1.
+* **Pyramid** – Array filled with ascending every sequential even number starting at 0, until reaching n-1, then descending by every sequential odd number until 1.
 
-Random Order – Array filled with every number in range 1 .. n, then randomized through Fisher-Yates shuffle. Random is seeded with 0.
+* **Random Order** – Array filled with every number in range 1 .. n, then randomized through Fisher-Yates shuffle. Random is seeded with 0.
 
-Stair x – Array filled by ascending numbers in steps of x size, until reaching the closest number to n, then starting over from 0 again. Using algorithm of  ([i] = (i % (ArrayLength / x +1)) * x).
+* **Stair x** – Array filled by ascending numbers in steps of x size, until reaching the closest number to n, then starting over from 0 again. Using algorithm of  ([i] = (i % (ArrayLength / x +1)) * x).
 
-Half-n-Half – Array filled interchangeably by 0 & n.
+* **Half-n-Half** – Array filled interchangeably by 0 & n.
 
-All Elements 0 – Every element is 0.
+* **All Elements 0** – Every element is 0.
 
-Random Values – Array filled by random values in Range 0 – 100.
+* **Random Values** – Array filled by random values in Range 0 .. 100.
 
-Sorted – Array is already sorted.
+* **Sorted** – Array is already sorted.
 
+## Results
 
 ![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/23b0ca3d-8803-4242-88a5-7f0607dca189)
 ![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/d0a914f5-311f-4918-af15-d3509714f892)
