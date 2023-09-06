@@ -1,5 +1,20 @@
 ## Bubble Sort
 
+    foreach(Index in Array)
+    {
+        if (Array[Index] > Array[Index + 1])
+        {
+            Swap(Index, Index + 1);
+            madeChange = true;
+        }
+        if (!madeChange)
+        {
+            Progress = Length;
+            break;
+        }
+        madeChange = false;
+    }
+
 ## Optimized Bubble Sort
 
 ## Insertion Sort
