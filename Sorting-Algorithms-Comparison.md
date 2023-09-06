@@ -10,10 +10,10 @@
 * [Selection Sort](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation#selection-sort)
 * [Quick Sort](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation#quick-sort) (Adapted from: [Introduction to Algorithms](https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/))
 
-### Data Tested on:
+### Data Setup
 
-Three categories, each with a different array size. (twenty, a hundred, and a thousand elements)
-Each category has nine ways an array can be organized, with algorithms being tested against each other for each variant in each category.
+Three different sizes of arrays filled with integers consisting of twenty, a hundred, and a thousand elements.
+There were nine different variants for an array to be organized in, with the algorithms being tested against each other on every variant per array size.
 
 ### Array Variants:
 
