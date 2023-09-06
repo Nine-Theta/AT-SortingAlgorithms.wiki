@@ -13,7 +13,6 @@
 ### Data Setup
 
 Three different sizes of arrays filled with integers consisting of twenty, a hundred, and a thousand elements.
-
 There were nine different variants for an array to be organized in,
 with the algorithms being tested against each other on every variant per array size.
 
