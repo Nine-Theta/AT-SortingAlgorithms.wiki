@@ -1,6 +1,20 @@
+Description
 
-![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/23b0ca3d-8803-4242-88a5-7f0607dca189)
-![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/d0a914f5-311f-4918-af15-d3509714f892)
+Testing setup
+
+Algorithms tested:
+-Bubble Sort
+-Optimized Bubble Sort
+-Insertion Sort
+-Selection Sort
+-Quick Sort
+
+Data Tested on:
+
+Three categories, each with a different array size. (twenty, a hundred, and a thousand elements)
+Each category has nine ways an array can be organized, with algorithms being tested against each other for each variant in each category.
+
+Array Variants:
 
 Inverted – Array filled with descending sequential numbers in range n .. 1.
 
@@ -17,3 +31,8 @@ All Elements 0 – Every element is 0.
 Random Values – Array filled by random values in Range 0 – 100.
 
 Sorted – Array is already sorted.
+
+
+![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/23b0ca3d-8803-4242-88a5-7f0607dca189)
+![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/d0a914f5-311f-4918-af15-d3509714f892)
+
