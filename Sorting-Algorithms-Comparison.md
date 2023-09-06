@@ -1,5 +1,6 @@
 ## Description
 
+
 ## Testing setup
 
 ### Algorithms tested:
@@ -33,6 +34,10 @@ Each category has nine ways an array can be organized, with algorithms being tes
 * **Sorted** – Array is already sorted.
 
 ## Results
+
+The algorithms are compared on two statistics,
+1. The amount of comparisons it makes between values
+2. The amount of times it writes data to the array
 
 ![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/23b0ca3d-8803-4242-88a5-7f0607dca189)
 ![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/d0a914f5-311f-4918-af15-d3509714f892)
