@@ -1,4 +1,9 @@
 ## Bubble Sort
+
+Bubble sort works by checking an element in the array against the next element, and swapping them if needed.
+It then checks the next element (which can be the previous element if it swapped them before) against the following, and continues in this manner until it reaches the end of the array upon which it returns to the first element for another pass through the data.
+It recognizes that the array is sorted if it makes no swaps during a pass.
+
     foreach(Index in Array)
     {
         if (Array[Index] > Array[Index + 1])
@@ -15,6 +20,10 @@
     }
 
 ## Optimized Bubble Sort
+
+Optimized bubble sort is identical to regular bubble sort, except it recognizes when an  element has been swapped to the end of the array. 
+If an element has reached the end of the sorting range, it is in the proper position, so it can be skipped for further checks to improve efficiency.
+
     foreach(Index in Array)
     {
         if (Array[Index] > Array[Index + 1])
@@ -35,6 +44,9 @@
     }
 
 ## Insertion Sort
+
+For every index, insertion sort selects that element, and looks backwards through every element with a lower index than it. For each of those indices it sets their element to the index above it, until it finds a value that is equal or higher to the selected element, it then sets the element to that higher index.
+
     foreach(Index in Array)
     {
         selected = Array[Index];
@@ -60,6 +72,9 @@
     }
 
 ## Selection Sort
+
+For every index, selection sort looks through every higher index for the element with the lowest value and swaps that with the current element.
+
     foreach(Index in Array)
     {
         indexLowest = Index;
@@ -78,6 +93,10 @@
     }
 
 ## Quick Sort
+
+Quick sort is a recursive algorithm, it selects a pivot value, and then sorts the array into two sections, one with every value lower than the pivot and the other higher than it. It then does the same thing again for every section, and subsequent subsections, until a subsection only contains one or two values, which in the latter case will be checked against each other and swapped if necessary.
+
+
     iLow = 0;
     iHigh = Length - 1;
 
