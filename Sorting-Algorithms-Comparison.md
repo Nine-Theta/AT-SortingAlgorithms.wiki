@@ -60,7 +60,7 @@ Optimized bubble sort performs only slightly better, beating bubble sort in the 
 
 Insertion Sort generally performs better than bubble sort in every metric, averaging about half the amount of writes and comparisons of optimized bubble. In a worst-case scenario of an inverted array however, its comparisons effectively equal optimized bubble. It also still writes to an array even when the array is already ordered.
 
-Selection Sort
+Selection Sort has a constant comparison count depending on the array size, with the amount being equal to n^2 +n. Its writes count is very low, however, with it never exceeding 2n in size.
 
 ![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/23b0ca3d-8803-4242-88a5-7f0607dca189)
 ![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/d0a914f5-311f-4918-af15-d3509714f892)
