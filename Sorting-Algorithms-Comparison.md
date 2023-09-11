@@ -54,6 +54,8 @@ The algorithms are compared on two statistics,
 
 I specifically did not compare completion time as this data would be influenced too much by the machine being tested on, the accuracy of the algorithm implementation, and on Unity's own performance.
 
+### Analysis
+
 By analyzing the data it quickly becomes clear bubble sort performs the worst in almost every scenario, and only becoming worse with larger data sets. The only case in which bubble sort wins out (regardless of input size) is when the data is already sorted.
 
 Optimized bubble sort performs only slightly better, beating bubble sort in the number of comparisons made.
