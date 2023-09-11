@@ -2,8 +2,16 @@
 * [Description](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Sorting-Algorithms-Comparison#description)
 * [Testing Setup](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Sorting-Algorithms-Comparison#testing-setup)
 * [Data Setup](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Sorting-Algorithms-Comparison#data-setup)
-* [Data Setup](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Sorting-Algorithms-Comparison#results)
+* [Results](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Sorting-Algorithms-Comparison#results)
 
 ### [Algorithm Pseudo‐code Implementation](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation)
+*[Bubble Sort](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation#bubble-sort)
+* [Optimized Bubble Sort](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation#optimized-bubble-sort)
+* [Insertion Sort](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation#insertion-sort)
+* [Selection Sort](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation#selection-sort)
+* [Quick Sort](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation#quick-sort)
 
 ### [Raw Testing Data](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Raw-Testing-Data)
+* [20 Elements](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Raw-Testing-Data#20-elements)
+* [100 Elements](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Raw-Testing-Data#100-elements)
+* [1000 Elements](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Raw-Testing-Data#1000-elements)
