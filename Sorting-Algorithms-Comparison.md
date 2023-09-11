@@ -12,7 +12,7 @@ Implement several sorting algorithms in a Unity project, and compare how the dif
 
 ## Testing setup
 
-Tests were performed using my own implementation of the algorithms in Unity. 
+Tests were performed using my own implementation of the algorithms in Unity, with algorithms sorting the input data from smallest to largest.
 
 
 ### Algorithms tested
