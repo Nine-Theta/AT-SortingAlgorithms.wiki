@@ -58,9 +58,11 @@ By analyzing the data it quickly becomes clear bubble sort performs the worst in
 
 Optimized bubble sort performs only slightly better, beating bubble sort in the number of comparisons made.
 
-Insertion Sort generally performs better than bubble sort in every metric, averaging about half the amount of writes and comparisons of optimized bubble. In a worst-case scenario of an inverted array however, its comparisons effectively equal optimized bubble. It also still writes to an array even when the array is already ordered.
+Insertion sort generally performs better than bubble sort in every metric, averaging about half the amount of writes and comparisons of optimized bubble. In a worst-case scenario of an inverted array however, its comparisons effectively equal optimized bubble. It also still writes to an array even when the array is already ordered.
 
-Selection Sort has a constant comparison count depending on the array size, with the amount being equal to n^2 +n. Its writes count is very low, however, with it never exceeding 2n in size.
+Selection sort has a constant comparison count depending on the array size, with the amount being equal to (n^2 +n)/2. Its writes count is very low, however, with it never exceeding 2n in size.
+
+Quick sort, despite its name, is not always the quickest. On small data sets it tends performs worse than other algorithms, at times even being beaten in comparison count by bubble sort. It performs well on larger array sizes, however, with both comparisons and writes staying comparatively low, unless it has to work with data that contains a lot of duplicate values, or is already sorted.
 
 ![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/23b0ca3d-8803-4242-88a5-7f0607dca189)
 ![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/d0a914f5-311f-4918-af15-d3509714f892)
