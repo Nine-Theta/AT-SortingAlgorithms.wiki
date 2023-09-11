@@ -54,6 +54,14 @@ The algorithms are compared on two statistics,
 
 I specifically did not compare completion time as this data would be influenced too much by the machine being tested on, the accuracy of the algorithm implementation, and on Unity's own performance.
 
+By analyzing the data it quickly becomes clear bubble sort performs the worst in almost every scenario, and only becoming worse with larger data sets. The only case in which bubble sort wins out (regardless of input size) is when the data is already sorted.
+
+Optimized bubble sort performs only slightly better, beating bubble sort in the number of comparisons made.
+
+Insertion Sort generally performs better than bubble sort in every metric, averaging about half the amount of writes and comparisons of optimized bubble. In a worst-case scenario of an inverted array however, its comparisons effectively equal optimized bubble. It also still writes to an array even when the array is already ordered.
+
+Selection Sort
+
 ![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/23b0ca3d-8803-4242-88a5-7f0607dca189)
 ![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/d0a914f5-311f-4918-af15-d3509714f892)
 
