@@ -1,6 +1,11 @@
 ## Description
 
 
+
+### Evaluation Proposal
+
+Implement several sorting algorithms in a Unity project, and compare how the different algorithms perform when handling varying input of integer data.
+
 ## Testing setup
 
 Tests were performed using my own implementation of the algorithms in Unity. 
