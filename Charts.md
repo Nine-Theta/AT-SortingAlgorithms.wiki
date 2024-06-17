@@ -1,6 +1,9 @@
 ## Comparisons
 ### 20 Element Comparison chart
 ![20 Elements](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/23b0ca3d-8803-4242-88a5-7f0607dca189)
+### 100 Element Comparison chart
+![100 Elements](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/64729ae1-c72c-4974-96a9-5e2c63bb25c7)
+
 
 ## Array Writes
 ### 20 Element Array Writes chart
