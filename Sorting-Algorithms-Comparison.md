@@ -12,7 +12,7 @@ Tests were performed using my own implementation of the algorithms in Unity, wit
 
 ### Data Setup
 
-Three different sizes of arrays filled with integers consisting of twenty, a hundred, and a thousand elements.
+Three different sizes of arrays filled with integers consisting of [twenty](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Charts#20-element-comparisons-chart), a [hundred](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Charts#100-element-comparisons-chart), and a [thousand](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Charts#1000-element-comparisons-chart) elements.
 There were nine different variants for an array to be organized in,
 with the algorithms being tested against each other on every variant per array size.
 
@@ -53,9 +53,6 @@ Insertion sort generally performs better than bubble sort in every metric, avera
 Selection sort has a constant comparison count depending on the array size, with the amount being equal to (n^2 +n)/2. Its writes count is very low, however, with it never exceeding 2n in size.
 
 Quick sort, despite its name, is not always the quickest. On small data sets it tends performs worse than other algorithms, at times even being beaten in comparison count by bubble sort. It performs better on larger array sizes, with both comparisons and writes staying comparatively low. However, it seems to have an issue with data that contains a lot of duplicate values, or is already in a sorted state.
-
-![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/23b0ca3d-8803-4242-88a5-7f0607dca189)
-![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/d0a914f5-311f-4918-af15-d3509714f892)
 
 ## Time Testing
 
