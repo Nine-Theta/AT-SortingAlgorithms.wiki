@@ -2,7 +2,12 @@
 ### 20 Element Comparison chart
 ![20 Elements](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/23b0ca3d-8803-4242-88a5-7f0607dca189)
 ### 100 Element Comparison chart
-![100 Elements](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/64729ae1-c72c-4974-96a9-5e2c63bb25c7)
+![100 Elements](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/77fb26eb-ed24-432d-b48d-c695a1ad194c)
+### 1000 Element Comparison chart
+![1000 Elements](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/851403e8-4bf4-4265-a7f2-3e3debb1266c)
+### 1000 Element Comparison chart without Bubble Sort
+![1000 Elements no Bubble](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/01bd9cd2-0f20-432d-aada-f301005573d8)
+
 
 
 ## Array Writes
