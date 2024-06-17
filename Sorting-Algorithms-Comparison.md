@@ -60,7 +60,18 @@ Quick sort, despite its name, is not always the quickest. On small data sets it 
 ## Time Testing
 
 I was requested to add data regarding algorithm completion time to the testing results. I was hesitant to do so as it is influenced by a lot of other factors such as what machine it is running on currently and if any other processes are taking up resources during a test. I have done my best to minimize variances in the testing data, but due to lacking a dedicated machine to perform tests with some of the data might be skewed.
+All algorithms were tested 5 times per data set, with the average value being compared in the charts.
 
 First up: all algorithms were time tested on array sizes of [20](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Charts#20-element-time-chart), [100](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Charts#100-element-time-chart), and [250](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Charts#250-element-time-chart) elements. An additional test on a [1111](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Charts#1111-element-time-chart) element array was run on insertion sort, selection sort, and quick sort.
+
+The reason for the seemingly oddly numbered final test is due to the way the quicksort algorithm was implemented. As a result of this a limitation exists for the maximum number of elements in an array, being 1111. When the number of elements exceed this a stack overflow occurs as a result of how Unity handles recursion within coroutines.
+Additionally, bubble sort and Optimized bubble sort have been removed from this final test for practical reasons, as the time required for even a single iteration of bubble sort takes over 10 minutes.
+
+### Analysis
+The thing that is immediately obvious from the charts is that both bubble sort and its "optimized" variant take a massive amount of time to sort an array, even on the smallest test size, compared to the other algorithms. The only exception being when the array is already sorted, where they even manage to outperform the competition at times.
+Other than this, Selection sort seems to struggle at 20 elements, then outperforming all other at a 100 elements, before returning to more average performance at 250 elements, and finally being the slowest of the the three algorithms at 1111 elements.
+
+For the 1111 element chart specifically an interesting thing that starts to happen is that quick sort starts to consistently outperform the other algorithms
+
 
 
