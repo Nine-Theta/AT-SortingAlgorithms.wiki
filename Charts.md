@@ -1,11 +1,11 @@
 ## Comparisons
-### 20 Element Comparison chart
+### 20 Element Comparisons chart
 ![20 Elements](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/23b0ca3d-8803-4242-88a5-7f0607dca189)
-### 100 Element Comparison chart
+### 100 Element Comparisons chart
 ![100 Elements](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/77fb26eb-ed24-432d-b48d-c695a1ad194c)
-### 1000 Element Comparison chart
+### 1000 Element Comparisons chart
 ![1000 Elements](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/851403e8-4bf4-4265-a7f2-3e3debb1266c)
-### 1000 Element Comparison chart without Bubble Sort
+### 1000 Element Comparisons chart without Bubble Sort
 ![1000 Elements no Bubble](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/01bd9cd2-0f20-432d-aada-f301005573d8)
 
 
@@ -13,6 +13,14 @@
 ## Array Writes
 ### 20 Element Array Writes chart
 ![20 Elements](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/d0a914f5-311f-4918-af15-d3509714f892)
+### 100 Element Array Writes chart
+![100 Elements](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/144b7526-2b6e-49d9-9a9f-113ffa66d33c)
+### 1000 Element Array Writes chart
+![1000 Elements](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/af89b2e3-0cf0-46af-8bc0-f2cbd20ea1f1)
+### 1000 Element Array Writes chart without Bubble Sort
+![1000 Elements no Bubble](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/72c02fe9-d2f6-429f-8a15-f8d255ef59af)
+
+
 
 ## Time Usage
 ### 20 Element Time chart
