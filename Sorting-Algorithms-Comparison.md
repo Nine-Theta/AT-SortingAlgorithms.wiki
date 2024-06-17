@@ -57,3 +57,14 @@ Quick sort, despite its name, is not always the quickest. On small data sets it 
 ![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/23b0ca3d-8803-4242-88a5-7f0607dca189)
 ![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/d0a914f5-311f-4918-af15-d3509714f892)
 
+## Time Testing
+
+I was requested to add data regarding algorithm completion time to the testing results. I was hesitant to do so as it is influenced by a lot of other factors such as what machine it is running on currently and if any other processes are taking up resources during a test. I have done my best to minimize variances in the testing data, but due to lacking a dedicated machine to perform tests with some of the data might be skewed.
+
+First up: all algorithms were time tested on array sizes of 20, 100, and 250 elements.
+
+![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/68cd49b1-37d5-4239-8c27-4b129425cc35)
+![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/77df8dd7-f57c-4bb3-9cd1-7f186f5a9d11)
+![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/44fa6cd1-5d6b-4dca-8946-b2bc50c9584b)
+![image](https://github.com/Nine-Theta/AT-SortingAlgorithms/assets/54443865/37da2d63-be3a-401a-92f9-748d669e9d54)
+
