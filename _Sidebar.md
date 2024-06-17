@@ -4,6 +4,8 @@
 * [Data Setup](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Sorting-Algorithms-Comparison#data-setup)
 * [Results](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Sorting-Algorithms-Comparison#results)
 
+### [Time-based Testing](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Sorting-Algorithms-Comparison#time-testing)
+
 ### [Algorithm Pseudo‐code Implementation](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation)
 * [Bubble Sort](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation#bubble-sort)
 * [Optimized Bubble Sort](https://github.com/Nine-Theta/AT-SortingAlgorithms/wiki/Algorithm-Pseudo%E2%80%90code-Implementation#optimized-bubble-sort)
